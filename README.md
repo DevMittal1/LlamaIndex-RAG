@@ -54,7 +54,7 @@ User -> FastAPI API -> ContentAgent -> [RAG Tools/Query Tools/Memory Tools]
 1. **Clone the repository**
 
 ```bash
-git clone -b master --single-branch https://github.com/DevMittal1/LlamaIndex-RAG.git
+git clone https://github.com/DevMittal1/LlamaIndex-RAG.git
 cd LlamaIndex-RAG
 ```
 
